@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monthly Expense Splitter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Expense Splitter</h1>
+        <p>Manage your monthly expenses smartly.</p>
+    </header>
+
+    <!-- SUMMARY CARDS -->
+
+    <div class="summary">
+
+        <div class="summary-card">
+            <p>Total Expenses</p>
+            <h2 id="totalExpense">₹0</h2>
+        </div>
+
+        <div class="summary-card">
+            <p>Total People</p>
+            <h2 id="totalPeople">0</h2>
+        </div>
+
+        <div class="summary-card">
+            <p>Per Person</p>
+            <h2 id="perPerson">₹0</h2>
+        </div>
+
+    </div>
+
+    <div class="main">
+
+        <!-- ADD EXPENSE -->
+
+        <section class="card">
+
+            <h2>Add Monthly Expense</h2>
+
+            <form id="expenseForm">
+
+                <label>Expense Name</label>
+                <input type="text" id="expenseName"
+                placeholder="e.g. Room Rent" required>
+
+                <label>Amount (₹)</label>
+                <input type="number" id="expenseAmount"
+                placeholder="Enter amount" min="0.01" step="0.01" required>
+
+                <label>Category</label>
+                <select id="category">
+                    <option value="Food">Food</option>
+                    <option value="Rent">Rent</option>
+                    <option value="Travel">Travel</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Bills">Bills</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label>Paid By</label>
+                <input type="text" id="paidBy"
+                placeholder="Enter person's name" required>
+
+                <button type="submit">+ Add Expense</button>
+
+            </form>
+
+        </section>
+
+        <!-- SPLITTER -->
+
+        <section class="card">
+
+            <h2>Split Expenses</h2>
+
+            <label>Number of People</label>
+            <input type="number" id="people"
+            placeholder="Enter number of people" min="1" value="2">
+
+            <label>People Names (comma separated)</label>
+            <input type="text" id="peopleNames"
+            placeholder="Rohit, Rahul, Aman">
+
+            <button id="splitBtn">Calculate Split</button>
+
+            <div id="splitResult" class="split-result">
+                <p>Your split calculation will appear here.</p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- EXPENSE LIST -->
+
+    <section class="card expense-section">
+
+        <h2>Monthly Expense History</h2>
+
+        <div class="expense-list" id="expenseList">
+
+            <p class="empty">No expenses added yet.</p>
+
+        </div>
+
+        <button id="clearBtn" class="clear-btn">
+            Clear All Expenses
+        </button>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

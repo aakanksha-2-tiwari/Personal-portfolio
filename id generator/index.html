@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College ID Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>College ID Generator</h1>
+        <p>Create your professional student identity card</p>
+    </header>
+
+    <div class="main">
+
+        <!-- FORM SECTION -->
+        <div class="form-section">
+            <h2>Student Details</h2>
+
+            <form id="idForm">
+
+                <label>Student Name</label>
+                <input type="text" id="name" placeholder="Enter full name" required>
+
+                <label>Roll Number</label>
+                <input type="text" id="roll" placeholder="Enter roll number" required>
+
+                <label>Enrollment Number</label>
+                <input type="text" id="enrollment" placeholder="Enter enrollment number">
+
+                <label>College Name</label>
+                <input type="text" id="college" placeholder="Enter college name" required>
+
+                <label>University</label>
+                <input type="text" id="university" placeholder="Enter university">
+
+                <label>Course</label>
+                <input type="text" id="course" placeholder="B.Tech" required>
+
+                <label>Branch</label>
+                <input type="text" id="branch" placeholder="Computer Science">
+
+                <label>Academic Session</label>
+                <input type="text" id="session" placeholder="2026 - 2030">
+
+                <label>Blood Group</label>
+                <input type="text" id="blood" placeholder="O+">
+
+                <label>Contact Number</label>
+                <input type="tel" id="phone" placeholder="Enter phone number">
+
+                <label>Upload Student Photo</label>
+                <input type="file" id="photo" accept="image/*">
+
+                <button type="submit">Generate ID Card</button>
+
+            </form>
+        </div>
+
+        <!-- ID CARD SECTION -->
+        <div class="preview-section">
+
+            <h2>ID Card Preview</h2>
+
+            <div class="id-card" id="idCard">
+
+                <div class="card-header">
+                    <div class="logo">🎓</div>
+                    <div>
+                        <h3 id="cardCollege">YOUR COLLEGE NAME</h3>
+                        <p id="cardUniversity">UNIVERSITY NAME</p>
+                    </div>
+                </div>
+
+                <div class="card-title">
+                    STUDENT IDENTITY CARD
+                </div>
+
+                <div class="student-photo">
+                    <img id="cardPhoto"
+                    src="https://placehold.co/120x140?text=PHOTO"
+                    alt="Student Photo">
+                </div>
+
+                <div class="student-info">
+
+                    <h2 id="cardName">STUDENT NAME</h2>
+
+                    <p><strong>Roll No:</strong>
+                    <span id="cardRoll">XXXXXXXX</span></p>
+
+                    <p><strong>Enrollment:</strong>
+                    <span id="cardEnrollment">XXXXXXXX</span></p>
+
+                    <p><strong>Course:</strong>
+                    <span id="cardCourse">B.Tech</span></p>
+
+                    <p><strong>Branch:</strong>
+                    <span id="cardBranch">Computer Science</span></p>
+
+                    <p><strong>Session:</strong>
+                    <span id="cardSession">2026 - 2030</span></p>
+
+                    <div class="bottom-info">
+                        <span>Blood: <b id="cardBlood">O+</b></span>
+                        <span id="cardPhone">0000000000</span>
+                    </div>
+
+                </div>
+
+                <div class="card-footer">
+                    AUTHORIZED STUDENT IDENTITY CARD
+                </div>
+
+            </div>
+
+            <button class="download-btn" id="downloadBtn">
+                Download ID Card
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

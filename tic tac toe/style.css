@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #090909;
+    color: #ffffff;
+    font-family: 'Outfit', sans-serif;
+    padding: 20px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+    padding: 30px 24px;
+    background: #141414;
+    border: 1px solid #292929;
+    border-radius: 24px;
+    box-shadow: 0 20px 70px rgba(0,0,0,0.5);
+}
+
+.subtitle {
+    color: #c6a15b;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+h1 {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin: 8px 0;
+}
+
+h1 span {
+    color: #d8ae62;
+}
+
+.description {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+.scoreboard {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr 1fr;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.score-card {
+    background: #1d1d1d;
+    border: 1px solid #303030;
+    border-radius: 14px;
+    padding: 13px 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    transition: 0.3s;
+}
+
+.score-card.active {
+    border-color: #c6a15b;
+    background: #272116;
+}
+
+.player-symbol {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.x {
+    color: #d8ae62;
+}
+
+.o {
+    color: #6db9e8;
+}
+
+.player-name {
+    font-size: 10px;
+    color: #999;
+    letter-spacing: 1px;
+}
+
+.score {
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.status {
+    color: #d8ae62;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+    aspect-ratio: 1;
+    margin: auto;
+}
+
+.cell {
+    background: #202020;
+    border: 1px solid #353535;
+    border-radius: 15px;
+    color: #d8ae62;
+    font-family: inherit;
+    font-size: clamp(42px, 12vw, 65px);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.cell:hover:not(:disabled) {
+    background: #302819;
+    border-color: #c6a15b;
+    transform: scale(1.03);
+}
+
+.cell.o-mark {
+    color: #6db9e8;
+}
+
+.cell:disabled {
+    cursor: not-allowed;
+}
+
+.cell.winner {
+    background: #40331d;
+    border-color: #e0b85f;
+    animation: winPulse 0.7s ease-in-out infinite alternate;
+}
+
+@keyframes winPulse {
+    from {
+        box-shadow: 0 0 5px #c6a15b;
+    }
+    to {
+        box-shadow: 0 0 18px #c6a15b;
+    }
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    font-family: inherit;
+}
+
+.restart-btn,
+.reset-btn {
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.restart-btn {
+    background: #d0a75e;
+    color: #111;
+    border: none;
+}
+
+.restart-btn:hover {
+    background: #e8c47f;
+    transform: translateY(-2px);
+}
+
+.reset-btn {
+    background: transparent;
+    border: 1px solid #414141;
+    color: #aaa;
+}
+
+.reset-btn:hover {
+    border-color: #d0a75e;
+    color: #d0a75e;
+}
+
+footer {
+    margin-top: 25px;
+    color: #555;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 380px) {
+    .game-container {
+        padding: 22px 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+}

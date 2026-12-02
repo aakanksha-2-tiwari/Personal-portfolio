@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe | Premium Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+
+        <header>
+            <p class="subtitle">THE CLASSIC GAME</p>
+            <h1>TIC <span>TAC</span> TOE</h1>
+            <p class="description">A battle of strategy and intelligence.</p>
+        </header>
+
+        <section class="scoreboard">
+            <div class="score-card active" id="xCard">
+                <span class="player-symbol x">X</span>
+                <span class="player-name">PLAYER X</span>
+                <span class="score" id="xScore">0</span>
+            </div>
+
+            <div class="score-card" id="drawCard">
+                <span class="player-name">DRAWS</span>
+                <span class="score" id="drawScore">0</span>
+            </div>
+
+            <div class="score-card" id="oCard">
+                <span class="player-symbol o">O</span>
+                <span class="player-name">PLAYER O</span>
+                <span class="score" id="oScore">0</span>
+            </div>
+        </section>
+
+        <div class="status" id="status">
+            PLAYER X'S TURN
+        </div>
+
+        <section class="board" id="board">
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+            <button class="cell" data-index="8"></button>
+        </section>
+
+        <div class="buttons">
+            <button id="restartBtn" class="restart-btn">
+                ↻ New Round
+            </button>
+
+            <button id="resetBtn" class="reset-btn">
+                Reset Score
+            </button>
+        </div>
+
+        <footer>
+            DESIGNED FOR STRATEGY LOVERS
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
